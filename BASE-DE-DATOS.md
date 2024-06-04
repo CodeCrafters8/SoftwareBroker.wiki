@@ -2,7 +2,7 @@
 
 ## **Planteo del proyecto Integrador:**
 
-## Basándose en los requerimientos funcionales del proyecto, se solicita realizar el diseño de la base de datos para la aplicación ARGBroker Demo. En esta etapa, se deberá
+Basándose en los requerimientos funcionales del proyecto, se solicita realizar el diseño de la base de datos para la aplicación ARGBroker Demo. En esta etapa, se deberá
 
 1. Identificar las entidades principales del sistema.
 2. Definir los atributos para cada entidad, considerando los datos necesarios para cumplir con las funcionalidades especificadas.
@@ -15,9 +15,10 @@
 
 **Entregable:** Documento que contenga el modelo relacional resultante y la documentación del diseño de la base de datos.
 
-**Entregable: Documentación**
 
-1. **Identificación de Entidades principales y sus atributos**
+## **Entregable: Documentación**
+
+### **Identificación de Entidades principales y sus atributos**
 
 Entidades principales del sistema
 
@@ -27,7 +28,7 @@ Entidades principales del sistema
 - Cotizaciones
 - Portafolio
 
-### Atributos para cada Entidad
+Atributos para cada Entidad
 
 **Inversor**
 
@@ -84,7 +85,7 @@ Entidades principales del sistema
 - TotalInvertidoActual
 - RendimientoTotal
 
-### Explicación de las tablas de la Base de Datos
+### **Explicación de las tablas de la Base de Datos**
 
 **Tabla Inversor**
 
@@ -161,7 +162,8 @@ Entidades principales del sistema
   - CantidadTenencia: Cantidad de acciones de esa denominación en el portafolio.
   - MontoInvertido: Valor comprometido en esas acciones.
   - Rendimiento: Ganancia o pérdida registrada en esas acciones.
-  - CotizacionActual: Muestra el valor de cotización de la acción actualizado para operaciones de venta y permite calcular el monto total invertido de cada Inversor.
+  - CotizacionActual: Muestra el valor de cotización de la acción actualizado para operaciones de venta y permite calcular el monto total invertido de 
+    cada Inversor.
 
 **Tabla PerfilInversor**
 
@@ -180,7 +182,7 @@ Entidades principales del sistema
   - Compra: Indica que la operación efectuada es compra.
   - Venta: Indica que la operación efectuada es venta.
 
-### Relaciones entre las Entidades
+### **Relaciones entre las Entidades**
 
 - Un **Inversor** tiene un **Portafolio**.
 - Un **Inversor** puede tener muchas **Operaciones**.
@@ -190,27 +192,30 @@ Entidades principales del sistema
 - **TipoOperacion** define si una operación es de compra o venta.
 - **Cotizaciones** representa la evolución dinámica del precio de cada **Acción**, por ello se relaciona con **Operaciones** para indicar el precio de la acción al momento de la operación (una cotización puede estar en muchas operaciones, pero cada operación tiene una sola cotización), y se relaciona con **Acciones** ya que cada acción tiene distintas cotizaciones según el momento, pero cada cotización corresponde a una única acción.
 
-### Aclaraciones
+### **Aclaraciones**
 
-- Calculamos la comisión del bróker como un atributo en la Tabla Operaciones ya que se puede calcular directamente como porcentaje de la operación de compra o de venta y simplifica las consultas relacionadas
+- Calculamos la comisión del bróker como un atributo en la Tabla Operaciones ya que se puede calcular directamente como porcentaje de la operación de compra o de venta y simplifica las consultas relacionadas.
 
-- La relación entre Portafolio y Acción entendimos que es de tipo muchos a muchos (cada acción puede estar en varios portafolios según el inversor y cada portafolio puede tener varias acciones distintas) por ende debemos agregar una tabla que relacione cada portafolio con sus acciones y esto se implementó mediante la tabla intermedia PortafolioAcciones
+- La relación entre Portafolio y Acción entendimos que es de tipo muchos a muchos (cada acción puede estar en varios portafolios según el inversor y cada portafolio puede tener varias acciones distintas) por ende debemos agregar una tabla que relacione cada portafolio con sus acciones y esto se implementó mediante la tabla intermedia PortafolioAcciones. 
+La tabla PortafolioAcciones permite registrar cuántas acciones de cada tipo están contenidas en cada portafolio, junto con el monto invertido y el rendimiento.
 
-La tabla PortafolioAcciones permite registrar cuántas acciones de cada tipo están contenidas en cada portafolio, junto con el monto invertido y el rendimiento
+- PortafolioAcciones contiene el atributo CotizacionActual, que muestra el valor de cotización de la acción actualizado y permite visualizarlo en la misma tabla de PortafolioAcciones y utilizarlo para el cálculo del MontoInvertido por cada inversor.
 
-- PortafolioAcciones contiene el atributo CotizacionActual, que muestra el valor de cotización de la acción actualizado y permite visualizarlo en la misma tabla de PortafolioAcciones y utilizarlo para el cálculo del MontoInvertido por cada inversor
+- Consideramos que la información de la cotización actual se obtiene de la tabla Cotizaciones cada vez que tenga una actualización de una acción y a su vez si corresponde a una acción que está en un portafolio de un inversor actualizar el atributo en PortafolioAcciones sin una relación directa entre las tablas Cotizaciones y PortafolioAcciones.
 
-- Consideramos que la información de la cotización actual se obtiene de la tabla Cotizaciones cada vez que tenga una actualización de una acción y a su vez si corresponde a una acción que está en un portafolio de un inversor actualizar el atributo en PortafolioAcciones sin una relación directa entre las tablas Cotizaciones y PortafolioAcciones
-
-### Normalización
+### **Normalización**
 
 Aplicamos el proceso de normalización para evitar que las entidades y sus atributos tengan redundancias o dependencias funcionales.
 
 - **1FN:** Cada tabla debe tener una clave primaria única y no se deben permitir valores repetidos en las columnas. Además, las tablas solo contienen valores atómicos.
+
 - **2FN:** Todos los atributos no clave son completamente dependientes de la clave primaria.
+
 - **3FN:** No hay dependencias transitivas entre atributos no clave.
 
-1. **Modelo Relacional Resultante**
+
+### **Modelo Relacional Resultante**
+
 
 ![Modelo Relacional](https://github.com/CodeCrafters8/SoftwareBroker/blob/9264459dff191e833bc524522dc878c8bc11e670/Modelo_relacional.png)
 
