@@ -128,7 +128,7 @@ Atributos para cada Entidad principal
 
 •	RendimientoTotal
 
-**### b)	Explicación de las tablas de la Base de Datos (Modelo relacional)**
+### **b)	Explicación de las tablas de la Base de Datos (Modelo relacional)**
 
 **Tabla Inversor**
 
@@ -289,7 +289,7 @@ o	Compra: Indica que la operación efectuada es compra.
 o	Venta: Indica que la operación efectuada es venta.
 
 
-**### c)	Relaciones entre las Entidades**
+### **c)	Relaciones entre las Entidades**
 
 •	Un Inversor tiene un Portafolio.
 
@@ -306,7 +306,7 @@ o	Venta: Indica que la operación efectuada es venta.
 •	Cotizaciones representa la evolución dinámica del precio de cada Acción, por ello se relaciona con Operaciones para indicar el precio de la acción al momento de la operación (una cotización puede estar en muchas operaciones, pero cada operación tiene una sola cotización), y se relaciona con Acciones ya que cada acción tiene distintas cotizaciones según el momento, pero cada cotización corresponde a una única acción.
 
 
-**### d)	Aclaraciones**
+### **d)	Aclaraciones**
 
 •	Calculamos la comisión del bróker como un atributo en la Tabla Operaciones ya que se puede calcular directamente como porcentaje de la operación de compra o de venta y simplifica las consultas relacionadas.
 
@@ -316,7 +316,7 @@ La tabla PortafolioAcciones permite registrar cuántas acciones de cada tipo est
 •	PortafolioAcciones contiene el atributo CotizacionActual, que muestra el valor de cotización de la acción actualizado y permite visualizarlo en la misma tabla de PortafolioAcciones y utilizarlo para el cálculo del MontoInvertido por cada inversor.
 Consideramos que la información de la cotización actual se obtiene de la tabla Cotizaciones cada vez que tenga una actualización de una acción y a su vez si corresponde a una acción que está en un portafolio de un inversor actualizar el atributo en PortafolioAcciones sin una relación directa entre las tablas Cotizaciones y PortafolioAcciones.
 
-**### e)	Normalización**
+### **e)	Normalización**
 
 Aplicamos el proceso de normalización para evitar que las entidades y sus atributos tengan redundancias o dependencias funcionales.
 
@@ -327,9 +327,10 @@ Aplicamos el proceso de normalización para evitar que las entidades y sus atrib
 •	3FN: No hay dependencias transitivas entre atributos no clave.
 
 
-**### f)	Modelo Relacional Resultante**
+### **f)	Modelo Relacional Resultante**
 
 ![Modelo Relacional](https://github.com/CodeCrafters8/SoftwareBroker/blob/9264459dff191e833bc524522dc878c8bc11e670/Modelo_relacional.png)
+
 **Link draw.io**: https://drive.google.com/file/d/1N9Eq_i7U8NCW8eRHgmkTVvkrpJchVaK8/view?usp=sharing
 
 
