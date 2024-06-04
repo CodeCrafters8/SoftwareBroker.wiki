@@ -329,7 +329,7 @@ Aplicamos el proceso de normalización para evitar que las entidades y sus atrib
 
 **### f)	Modelo Relacional Resultante**
 
-![Modelo Relacional](Modelo_relacional.png)
+![Modelo Relacional](https://github.com/CodeCrafters8/SoftwareBroker/blob/9264459dff191e833bc524522dc878c8bc11e670/Modelo_relacional.png)
 **Link draw.io**: https://drive.google.com/file/d/1N9Eq_i7U8NCW8eRHgmkTVvkrpJchVaK8/view?usp=sharing
 
 
