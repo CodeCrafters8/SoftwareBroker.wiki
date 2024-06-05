@@ -1,7 +1,63 @@
+## Conformación como instrumento legal y cláusulas
 
+CodeCrafters, se conforma como una Sociedad de Responsabilidad Limitada (SRL), donde cada integrante cumple el rol de socio fundador de la SRL, donde cada uno participará de forma equitativa, con el fin de asegurar la igualdad de beneficios y participación en la toma de decisiones.
 
+## Funcionalidad de cada miembro
 
-***
+- **Director Técnico (CTO)**: Será la persona responsable de liderar el equipo del software, debe trabajar en conjunto con el desarrollador principal y el Administrador de Base de Datos. A su vez, es el encargado de dirigir tanto la planificación estratégica como las operaciones diarias de la empresa, además de ejercer como su representante legal y principal punto de contacto con terceros.
+- **Desarrolladores (Programación)**: Su enfoque se orientaría hacia el desarrollo de las funcionalidades y atributos del software, garantizando su solidez, capacidad de escalabilidad y cumplimiento con los estándares de calidad más altos.
+- **Administradores de Base de Datos**: Encargados de diseñar, implementar y mantener la arquitectura de la base de datos del software, garantizando su eficiencia, seguridad y cumplimiento de los criterios de rendimiento del sistema.
+- **Especialista en Finanzas/Tesorero**: Responsable de supervisar las operaciones financieras de la empresa, lo que implica gestionar las inversiones necesarias para el desarrollo y lanzamiento del software. Su papel es fundamental para mantener la estabilidad económica de la SRL.
+
+## Estructura Organizacional
+
+Christian Dagatti, director técnico; Romina Huk, desarrollo; Cesia Cáceres, desarrollo; Mauricio Berbotto, Finanzas y desarrollo; Marco Barrenechea, base de datos; Lighuen Camargo, base de datos.
+
+## Las cláusulas planteadas son
+
+1. **Duración de la SRL**: Un año contado a partir de la fecha de su conformación y firma de contrato.
+2. **Aportaciones de capital**: Todos los socios realizarán aportaciones iguales en términos de capital, tiempo y/o recursos.
+3. **Participación en las ganancias y pérdidas**: Las ganancias y pérdidas se repartirán equitativamente entre todos los socios.
+4. **Administración y toma de decisiones**: Las decisiones importantes se tomarán por mayoría de votos o por consenso, según se acuerde. Se puede designar un CEO o gerente para liderar el proyecto, con responsabilidades definidas, aunque todos los socios mantendrán igual poder de decisión.
+5. **Distribución de responsabilidades**: Las tareas y responsabilidades se asignan equitativamente entre los socios, basándose en las habilidades y competencias de cada uno, teniendo así cada quien su rol en la empresa.
+6. **Confidencialidad**: Cláusulas de confidencialidad para proteger la información sensible de los inversores y la empresa.
+7. **Propiedad intelectual**: La propiedad intelectual del software y otros activos se compartirá igualmente entre los socios.
+8. **Prevención de conflictos de interés**: Políticas claras para declarar y manejar posibles conflictos de interés.
+9. **Resolución de disputas**: Procedimientos para resolver disputas internas, como mediación o arbitraje.
+10. **Cláusulas de salida**: Procedimientos para la salida de socios, incluyendo la transferencia de participaciones y condiciones para la salida.
+11. **Cumplimiento legal**: Asegurar el cumplimiento de las regulaciones locales, provinciales y nacionales, especialmente las regulaciones de la CNV y la legislación de Córdoba.
+
+## Matriculación a nivel provincial
+
+Teniendo en cuenta que la empresa funcionará como SRL y todos los socios participan activamente en el desarrollo del software, cada uno debe matricularse en el Colegio de Profesionales en Informática de la Provincia de Córdoba (CIIC).
+
+## Requerimientos del código y las bases de datos
+
+Tanto el código como la base de datos deben cumplir con la Ley de Protección de Datos Personales (Ley 25.326) y su reglamentación. Más en detalle:
+
+### Requerimientos para el Código Programado
+
+1. **Protección de datos personales**: El código programado debe garantizar la protección de datos personales.
+2. **Seguridad informática**: El código debe incluir medidas de seguridad informática para proteger la integridad y confidencialidad de la información.
+3. **Licenciamiento de software**: Se deben respetar las licencias de software utilizadas en el desarrollo del código y asegurar que el software cumpla con los términos de las licencias de código abierto o propietarias que se utilicen.
+
+### Requerimientos para las Bases de Datos
+
+1. **Protección de datos**: Las bases de datos deben diseñarse y gestionarse de acuerdo con las normativas de protección de datos personales.
+2. **Consentimiento y finalidad**: Se debe obtener el consentimiento de los usuarios para la recolección y uso de sus datos personales, y asegurarse de que la información se utilice únicamente para los fines específicos para los cuales fue recopilada.
+3. **Derechos de los titulares de datos**: Se deben respetar los derechos de los titulares de datos, como el derecho de acceso, rectificación, cancelación y oposición (derechos ARCO).
+4. **Seguridad y respaldo**: Las bases de datos deben implementar medidas de seguridad adecuadas para proteger la información contra accesos no autorizados y garantizar la integridad de los datos. Además, se deben realizar respaldos periódicos de los datos para prevenir pérdidas de información.
+
+## Pasos para el registro
+
+Pasos a seguir para que la empresa sea parte del Registro Nacional de Software:
+
+1. **Registro ante la AFIP**: CodeCrafters S.R.L debe estar registrada y al día con sus obligaciones fiscales ante la AFIP.
+2. **Cumplimiento de requisitos del Registro Nacional de Software**: Respetar los derechos de autor y la propiedad intelectual, proporcionar información veraz y transparente, cumplir con normativas y estándares aplicables, y demostrar responsabilidad ética y social en el desarrollo y uso del software.
+3. **Presentación de la documentación requerida**: Una vez identificados los requisitos, CodeCrafters S.R.L debe preparar y presentar la documentación necesaria para la inscripción en el Registro Nacional de Software.
+4. **Pago de tasas o aranceles**: Es posible que se requiera el pago de tasas o aranceles para completar el proceso de inscripción en el Registro Nacional de Software.
+5. **Revisión y aprobación**: Una vez presentada la documentación y completado el proceso de inscripción, la autoridad competente revisará la solicitud. Si se cumplen todos los requisitos, la empresa será aprobada y registrada en el Registro Nacional de Software.
+6. **Mantenimiento del registro**: La empresa debe mantener sus datos actualizados y cumplir con cualquier requisito adicional establecido por las autoridades competentes para mantener su registro vigente.
 
 ## Penalizaciones ante la falta de matriculación
 
