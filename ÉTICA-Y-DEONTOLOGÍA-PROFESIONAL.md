@@ -34,4 +34,52 @@ Si Romina Huk reutiliza el código de la empresa para fines personales, los dem�
 
 Si Marco Barrenechea reutiliza el código para fines personales a nivel internacional, los demás pueden respaldarse en los distintos convenios internacionales sobre propiedad intelectual, los tratados de libre comercio y los acuerdos bilaterales que Argentina posee con numerosos países, especialmente en el Convenio de Budapest, que protegen los derechos de autor a nivel internacional y en base a esto accionar legalmente sobre dicha reutilización no autorizada haciendo valer sus derechos de autor y buscando una reparación por la infracción.
 
-***
+## Base de datos adulterada de manera externa
+
+Si la base de datos es adulterada de manera externa, a nivel nacional, ARGBroker puede respaldarse en las siguientes leyes:
+
+1. *Ley de protección de datos personales (Ley 25.326)*: Esta ley establece los derechos de los titulares de los datos.
+2. *Ley de delitos informáticos (Ley 26.388)*: Esta ley modifica el Código Penal para incluir delitos informáticos, incluyendo la alteración de datos.
+
+## Base de datos adulterada a nivel internacional
+
+Si los datos de la base de datos de ARGBroker son adulterados de manera externa a nivel internacional, la CodeCrafters puede respaldarse en varios instrumentos legales, como el convenio de Berna, el GPDR de la Unión Europea, etc., pero sobre todo en el Convenio de Budapest que facilita la cooperación internacional y la asistencia mutua en la investigación y persecución de delitos informáticos, incluyendo la adulteración de datos.
+
+## Negligencia de los programadores
+
+Cuando los programadores incurren en una negligencia, se pueden acudir a distintos instrumentos legales, dependiendo de quien acuse esa negligencia:
+
+● *Clientes afectados*: Pueden recurrir a la Ley de Defensa del Consumidor (Ley 24.240) para reclamar daños y perjuicios.
+● *Organismos profesionales (CPCIPC)*: ARGBroker debe informar al Colegio de Profesionales de la Ingeniería Civil y el Centro de Ingenieros de la Provincia de Córdoba quienes en base a la Ley 7642, evaluarán la conducta y sancionarán en caso que haya sido negligente.
+
+## Implementación de seguridad
+
+Para cumplir con la Ley 25.326 de Protección de Datos Personales, ARGBroker debe:
+
+- Designar un responsable de seguridad
+- Implementar medidas técnicas (como cifrado y firewalls) y organizativas (políticas de acceso restringido)
+- Desarrollar políticas de protección de datos
+- Realizar evaluaciones de riesgo
+- Capacitar al personal sobre prácticas de manejo de datos
+- Gestionar incidentes de seguridad con procedimientos establecidos
+- Notificar brechas de seguridad a la Dirección Nacional de Protección de Datos Personales y a los afectados
+- Asegurar que los titulares puedan ejercer sus derechos de acceso, rectificación, cancelación y oposición (derechos ARCO)
+
+## Reemplazo de proveedor
+
+Si el cliente decide reemplazar a ARGBroker por otro proveedor, actuar de manera ética implica:
+
+- *Transparencia y comunicación*: Informar al cliente sobre el proceso de transición y proporcionar toda la documentación necesaria.
+- *Cooperación*: Colaborar con el nuevo proveedor, ofreciendo transferencia de conocimientos y asistencia técnica. Por ejemplo, pasándole los datos con el formato que el nuevo proveedor necesita.
+- *Confidencialidad*: Asegurar la transferencia segura de datos cumpliendo con la Ley 25.326 y destruir de manera segura los datos innecesarios.
+- *Profesionalismo*: Mantener una actitud respetuosa y profesional hacia el cliente y el nuevo proveedor.
+- *Obligaciones contractuales*: Completar tareas pendientes, cumplir obligaciones contractuales y realizar una liquidación justa de cuentas. Se puede negociar con el cliente, cobrando el sistema, y por cada acción que CodeCrafters tenga que realizar por la decisión del cliente de cambiar de proveedor. Para evitar conflictos es recomendable aplicar una cláusula en Términos y Condiciones donde se especifique que, para cambiar de proveedor, se deberá abonar por los servicios de migración.
+
+## Denuncia por divulgación de datos
+
+Si un usuario denuncia a CodeCrafters por divulgación de sus datos personales, la legislación a la que probablemente recurra es la Ley 25.326. Para respaldarse CodeCrafters debería:
+
+- *Demostrar cumplimiento normativo*: Demostrar adhesión a la Ley 25.326.
+- *Investigación interna*: Determinar el origen de la divulgación y tomar medidas correctivas.
+- *Colaboración con la autoridad*: Proporcionar toda la información necesaria.
+- *Respeto a los derechos del Usuario*: Garantizar los derechos ARCO.
