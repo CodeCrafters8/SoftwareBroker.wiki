@@ -36,25 +36,25 @@ Si Marco Barrenechea reutiliza el código para fines personales a nivel internac
 
 ## Base de datos adulterada de manera externa
 
-Si la base de datos es adulterada de manera externa, a nivel nacional, ARGBroker puede respaldarse en las siguientes leyes:
+Si la base de datos es adulterada de manera externa, a nivel nacional, CodeCrafters puede respaldarse en las siguientes leyes:
 
 1. *Ley de protección de datos personales (Ley 25.326)*: Esta ley establece los derechos de los titulares de los datos.
 2. *Ley de delitos informáticos (Ley 26.388)*: Esta ley modifica el Código Penal para incluir delitos informáticos, incluyendo la alteración de datos.
 
 ## Base de datos adulterada a nivel internacional
 
-Si los datos de la base de datos de ARGBroker son adulterados de manera externa a nivel internacional, la CodeCrafters puede respaldarse en varios instrumentos legales, como el convenio de Berna, el GPDR de la Unión Europea, etc., pero sobre todo en el Convenio de Budapest que facilita la cooperación internacional y la asistencia mutua en la investigación y persecución de delitos informáticos, incluyendo la adulteración de datos.
+Si los datos de la base de datos de ARGBroker es adulterada de manera externa a nivel internacional, CodeCrafters puede respaldarse en varios instrumentos legales, como el convenio de Berna, el GPDR de la Unión Europea, etc., pero sobre todo en el Convenio de Budapest que facilita la cooperación internacional y la asistencia mutua en la investigación y persecución de delitos informáticos, incluyendo la adulteración de datos.
 
 ## Negligencia de los programadores
 
 Cuando los programadores incurren en una negligencia, se pueden acudir a distintos instrumentos legales, dependiendo de quien acuse esa negligencia:
 
 ● *Clientes afectados*: Pueden recurrir a la Ley de Defensa del Consumidor (Ley 24.240) para reclamar daños y perjuicios.
-● *Organismos profesionales (CPCIPC)*: ARGBroker debe informar al Colegio de Profesionales de la Ingeniería Civil y el Centro de Ingenieros de la Provincia de Córdoba quienes en base a la Ley 7642, evaluarán la conducta y sancionarán en caso que haya sido negligente.
+● *Organismos profesionales (CPCIPC)*: CodeCrafters debe informar al Colegio de Profesionales de la Ingeniería Civil y el Centro de Ingenieros de la Provincia de Córdoba quienes en base a la Ley 7642, evaluarán la conducta y sancionarán en caso que haya sido negligente.
 
 ## Implementación de seguridad
 
-Para cumplir con la Ley 25.326 de Protección de Datos Personales, ARGBroker debe:
+Para cumplir con la Ley 25.326 de Protección de Datos Personales, CodeCrafters debe:
 
 - Designar un responsable de seguridad
 - Implementar medidas técnicas (como cifrado y firewalls) y organizativas (políticas de acceso restringido)
@@ -67,7 +67,7 @@ Para cumplir con la Ley 25.326 de Protección de Datos Personales, ARGBroker deb
 
 ## Reemplazo de proveedor
 
-Si el cliente decide reemplazar a ARGBroker por otro proveedor, actuar de manera ética implica:
+Si el cliente decide reemplazar a CodeCrafters por otro proveedor, actuar de manera ética implica:
 
 - *Transparencia y comunicación*: Informar al cliente sobre el proceso de transición y proporcionar toda la documentación necesaria.
 - *Cooperación*: Colaborar con el nuevo proveedor, ofreciendo transferencia de conocimientos y asistencia técnica. Por ejemplo, pasándole los datos con el formato que el nuevo proveedor necesita.
