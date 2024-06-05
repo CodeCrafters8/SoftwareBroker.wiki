@@ -149,9 +149,10 @@ La aplicación ARGBroker Demo se desarrollará inicialmente como una versión de
 
 ## **Clases del Sistema**
 
-## **Inversor**
+### **Clase: Inversor**
+
 **Atributos:**
- - **Id\_Inversor:** Identificador único del inversor.
+ - **Id_Inversor:** Identificador único del inversor.
  - **nombre:** Nombre del inversor.
  - **Apellido:** Apellido del inversor.
  - **Dni:** Número de Identificación del inversor.
@@ -160,8 +161,8 @@ La aplicación ARGBroker Demo se desarrollará inicialmente como una versión de
  - **email:** Correo electrónico del inversor.
  - **password:** Contraseña del inversor (almacenada de forma segura).
  - **saldoInicial:** Saldo disponible en la cuenta demo.
- - **id\_PerfilInversionista:** Selección del tipo de inversor según Tolerancia al riesgo.
- - **id\_portafolio:** Lista de acciones compradas por el inversor.
+ - **id_PerfilInversionista:** Selección del tipo de inversor según Tolerancia al riesgo.
+ - **id_portafolio:** Lista de acciones compradas por el inversor.
 
 **Métodos:**
  - **registrarInversor(nombre, email, password):** Registra un nuevo inversor y asigna un saldo inicial.
@@ -169,10 +170,10 @@ La aplicación ARGBroker Demo se desarrollará inicialmente como una versión de
  - **actualizarSaldoInicial(monto):** Actualiza el saldo del inversor
  - **asignarPerfil ():** Selecciona el tipo de perfil inversionista.
 
-## **PerfilInversionista**
+### **PerfilInversionista**
 
 **Atributos:**
- - **id\_PerfilInversionista:** Identificador único del perfil inversionista.
+ - **id_PerfilInversionista:** Identificador único del perfil inversionista.
  - **nivelRiesgo:** Nivel de tolerancia al riesgo (ej., conservador, medio, agresivo).
  - **duracionInversion:** Tiempo de duración preferida para las inversiones (corto plazo, medio plazo, largo plazo).
  - **preferenciaInversion:** Preferencia del tipo de inversión (renta fija, renta variable, mixto).
@@ -182,167 +183,149 @@ La aplicación ARGBroker Demo se desarrollará inicialmente como una versión de
  - **actualizarPerfil (nivel Riesgo, duracionInversion):** Método para actualizar el perfil del inversionista.
  - **establecerPreferenciaInversion ():** Método para establecer la preferencia de inversión basado en el nivel de riesgo.
 
-## **Acción**
+### **Acción**
 
 **Atributos:**
- - **id\_Accion:** Identificador único de la acción.
+ - **id_Accion:** Identificador único de la acción.
  - **ticker:** Símbolo de la acción (ej. ALUA).
  - **nombre:** Nombre de la empresa (ej. Aluminio Argentino S.A).
  - **sector:** Rubro de la empresa.
 
-## **Cotización**
+### **Cotización**
 
 **Atributos:**
  - **id_Cotizacion:** Identificador único de la cotización.
- - id_Accion: Identificador único de la acción.
- - fecha: Fecha y hora de la transacción.
- - ultimoOperado: Último precio al que se negoció la acción.
- - precioApertura: Precio actual de compra.
- - minimoDiario: Precio más bajo del día.
- - maximoDiario: Precio más alto del día.
- - precioCompraActual: Precio actual de compra.
- - precioVentaActual: Precio actual de venta.
- - ultimoPrecioCierre: Precio de cierre del día anterior.
- - cantidadVentaDiaria: Número de acciones vendidas durante el día.
+ - **id_Accion:** Identificador único de la acción.
+ - **fecha:** Fecha y hora de la transacción.
+ - **ultimoOperado:** Último precio al que se negoció la acción.
+ - **precioApertura:** Precio actual de compra.
+ - **minimoDiario:** Precio más bajo del día.
+ - **maximoDiario: Precio más alto del día.
+ - **precioCompraActual:** Precio actual de compra.
+ - **precioVentaActual:** Precio actual de venta.
+ - **ultimoPrecioCierre:** Precio de cierre del día anterior.
+ - **cantidadVentaDiaria:** Número de acciones vendidas durante el día.
 
 **Métodos:**
+ - **actualizarCotizacion(cotización):** Actualiza los datos de cotización de la acción.
+ - **obtenerCotizacion ():** Devuelve los datos de cotización de la acción.
 
-- actualizarCotizacion(cotización): Actualiza los datos de cotización de la acción.
-- obtenerCotizacion (): Devuelve los datos de cotización de la acción.
-
-**Clase:**  **Operaciones**
+### **Operaciones**
 
 **Atributos:**
-
-- id\_Operacion: Identificador único de la operación.
-- id\_usuario: Usuario que realiza la operación.
-- id\_TipoOperacion: Tipo de operación. (compra o venta).
-- id\_Cotizacion: Acción involucrada en la operación.
-- fecha: Fecha y hora de la transacción.
-- precioOperado: Precio al que se realiza la operación.
-- cantidadOperada: Cantidad de acciones compradas o vendidas.
-- MontoTotal: en pesos argentinos de la operación (Precio por cantidad).
-- comisionBroker: Comisión cobrada por la transacción.
-- fecha: Fecha y hora de la transacción.
+ - **id_Operacion:** Identificador único de la operación.
+ - **id_usuario:** Usuario que realiza la operación.
+ - **id_TipoOperacion:** Tipo de operación. (compra o venta).
+ - **id_Cotizacion:** Acción involucrada en la operación.
+ - **fecha:** Fecha y hora de la transacción.
+ - **precioOperado:** Precio al que se realiza la operación.
+ - **cantidadOperada:** Cantidad de acciones compradas o vendidas.
+ - **MontoTotal:** en pesos argentinos de la operación (Precio por cantidad).
+ - **comisionBroker:** Comisión cobrada por la transacción.
+ - **fecha:** Fecha y hora de la transacción.
 
 **Métodos:**
+ - **registrarOperacion (usuario, acción, tipo, cantidad, precio):** Registra una nueva transacción.
+ - **calcularComision (precio, cantidad):** Calcula la comisión del 1.5% sobre el monto total de la transacción.
 
-- registrarOperacion (usuario, acción, tipo, cantidad, precio): Registra una nueva transacción.
-- calcularComision (precio, cantidad): Calcula la comisión del 1.5% sobre el monto total de la transacción.
-
-**Clase:**  **TipoOperacion**
-
-**Atributos:**
-
-- id\_Accion: Identificador único de la acción.
-- ticker: Símbolo de la acción (ej. ALUA).
-- nombre: Nombre de la empresa (ej. Aluminio Argentino S.A).
-- sector: Rubro de la empresa.
-
-**Clase:**  **Portafolio**
+### **TipoOperacion**
 
 **Atributos:**
+ - **id_Accion:** Identificador único de la acción.
+ - **ticker:** Símbolo de la acción (ej. ALUA).
+ - **nombre:** Nombre de la empresa (ej. Aluminio Argentino S.A).
+ - **sector:** Rubro de la empresa.
 
-- id\_usuario: Usuario propietario del portafolio.
-- id\_accion: Lista de acciones con sus cantidades y valores correspondientes.
-- SaldoCuentaPesos: Monto en pesos argentinos en cartera para operar.
-- TotalInvertidoActual: Monto invertido en acciones expresado en pesos argentinos.
-- RendimientoTotal: Expresión del rendimiento actual de la cartera de inversiones considerando los momentos de compras y los valores actuales.
+### **Portafolio**
+
+**Atributos:**
+ - **id_usuario:** Usuario propietario del portafolio.
+ - **id_accion:** Lista de acciones con sus cantidades y valores correspondientes.
+ - **SaldoCuentaPesos:** Monto en pesos argentinos en cartera para operar.
+ - **TotalInvertidoActual:** Monto invertido en acciones expresado en pesos argentinos.
+ - **RendimientoTotal:** Expresión del rendimiento actual de la cartera de inversiones considerando los momentos de compras y los valores actuales.
 
 **Métodos:**
+ - **actualizarPortafolio (acción, cantidad, tipo):** Actualiza el portafolio del usuario tras una transacción.
+ - **calcularTotalInvertido ():** Calcula el monto total invertido en acciones.
+ - **calcularGananciaPerdida ():** Calcula la ganancia o pérdida actual del portafolio.
 
-- actualizarPortafolio (acción, cantidad, tipo): Actualiza el portafolio del usuario tras una transacción.
-- calcularTotalInvertido (): Calcula el monto total invertido en acciones.
-- calcularGananciaPerdida (): Calcula la ganancia o pérdida actual del portafolio.
-
-**Clase:**  **PortafolioAcciones**
-
-**Atributos:**
-
-- id\_Portafolio: Identificador del portafolio.
-- id\_Accion: Identificador único de la acción.
-- CantidadTenencia: Cantidad de acciones de esa denominación en el portafolio.
-- MontoInvertido: Valor comprometido en esas acciones.
-- Rendimiento: Ganancia o pérdida registrada en esas acciones.
-- CotizacionActual: Muestra el valor de cotización de la acción actualizado para operaciones de venta y permite calcular el monto total invertido de cada Inversor.
-
-**Clase:**  **Sistema**
+### **PortafolioAcciones**
 
 **Atributos:**
+ - **id_Portafolio:** Identificador del portafolio.
+ - **id_Accion:** Identificador único de la acción.
+ - **CantidadTenencia:** Cantidad de acciones de esa denominación en el portafolio.
+ - **MontoInvertido:** Valor comprometido en esas acciones.
+ - **Rendimiento:** Ganancia o pérdida registrada en esas acciones.
+ - **CotizacionActual:** Muestra el valor de cotización de la acción actualizado para operaciones de venta y permite calcular el monto total invertido de cada Inversor.
 
-- id\_usuarios: Lista de usuarios registrados.
-- id\_Cotizaciones: Lista de acciones disponibles en el mercado.
-- Id\_Operaciones: Lista de operaciones realizadas.
+### **Sistema**
+
+**Atributos:**
+ - **id_usuarios:** Lista de usuarios registrados.
+ - **id_Cotizaciones:** Lista de acciones disponibles en el mercado.
+ - **id_Operaciones:** Lista de operaciones realizadas.
 
 **Métodos:**
+ - **registrarInversor (nombre, email, password):** Registra un nuevo usuario en el sistema.
+ - **autenticarInversor (email, password):** Autentica a un usuario.
+ - **obtenerCotizaciones ():** Devuelve la lista de cotizaciones de acciones.
+ - **registrarOperaciones (usuario, acción, tipo, cantidad, precio):** Registra una nueva transacción.
+ - **actualizarCotizaciones(cotizaciones):** Actualiza las cotizaciones de las acciones.
 
-- registrarInversor (nombre, email, password): Registra un nuevo usuario en el sistema.
-- autenticarInversor (email, password): Autentica a un usuario.
-- obtenerCotizaciones (): Devuelve la lista de cotizaciones de acciones.
-- registrarOperaciones (usuario, acción, tipo, cantidad, precio): Registra una nueva transacción.
-- actualizarCotizaciones(cotizaciones): Actualiza las cotizaciones de las acciones.
 
-**Relaciones Entre Clases**
+## **Relaciones Entre Clases**
 
-1. **Inversor - Portafolio**
+1. ### **Inversor - Portafolio**
+    - **Relación:** Composición
+    - **Descripción:** Cada inversor tiene un portafolio. El portafolio no existe sin el inversor.
+    - **Detalles:** Un inversor contiene su portafolio, que se compone de las acciones que ha comprado.
 
-- **Relación:** Composición
-- **Descripción:** Cada inversor tiene un portafolio. El portafolio no existe sin el inversor.
-- **Detalles:** Un inversor contiene su portafolio, que se compone de las acciones que ha comprado.
+2. ### **Inversor - Operaciones**
+    - **Relación:** Asociación
+    - **Descripción:** Un inversor puede realizar múltiples operaciones. Cada operación está asociada a un inversor
+    - **Detalles:** Cuando un inversor compra o vende una acción, se crea una transacción que registra esta operación.
 
-1. **Inversor - Operaciones**
+3. ### **Inversor - Accion**
+    - **Relación:** Asociación (a través de Operaciones)
+    - **Descripción:** Un inversor puede poseer múltiples acciones y realizar operaciones sobre ellas.
+    - **Detalles:** La relación directa entre Inversor y Acción se maneja a través de Operaciones y Portafolio.
 
-- **Relación:** Asociación
-- **Descripción:** Un inversor puede realizar múltiples operaciones. Cada operación está asociada a un inversor
-- **Detalles:** Cuando un inversor compra o vende una acción, se crea una transacción que registra esta operación.
+4. ### **Inversor - PerfilInversionista:**
+    - **Relación:** Composición
+    - **Descripción:** Cada inversor tiene un perfil de inversionista que guía sus decisiones de inversión.
 
-1. **Inversor - Accion**
+1. ### **Portafolio - Acción**
+    - **Relación:** Asociación (a través de PortafolioAcciones)
+    - **Descripción:** Un portafolio contiene múltiples acciones.
+    - **Detalles:** El portafolio de un inversor incluye todas las acciones compradas por el inversor, cada una con su cantidad y valor correspondiente.
 
-- **Relación:** Asociación (a través de Operaciones)
-- **Descripción:** Un inversor puede poseer múltiples acciones y realizar operaciones sobre ellas.
-- **Detalles:** La relación directa entre Inversor y Acción se maneja a través de Operaciones y Portafolio.
+1. ### **Portafolio - PortafolioAcciones:**
+    - **Relación:** Composición
+    - **Descripción:** Cada portafolio tiene un portafolioAcciones que agrupa registros de ese portafolio.
 
-1. **Usuario - PerfilInversionista:**
+1. ### **Operaciones - Cotizacion**
+    - **Relación:** Asociación
+    - **Descripción:** Cada operación involucra una acción específica.
+    - **Detalles:** Una operación registra la compra o venta de una cierta cantidad de una acción específica.
 
-- Relación: Composición
-- Descripción: Cada inversor tiene un perfil de inversionista que guía sus decisiones de inversión.
+1. ### **Sistema - Inversor**
+    - **Relación:** Asociación
+    - **Descripción:** El sistema gestiona múltiples inversores.
+    - **Detalles:** El sistema mantiene una lista de todos los inversores registrados.
 
-1. **Portafolio - Acción**
+2. ### **Sistema - Cotizacion**
+    - **Relación:** Asociación
+    - **Descripción:** El sistema gestiona múltiples acciones disponibles en el mercado.
+    - **Detalles:** El sistema mantiene una lista de todas las acciones disponibles y sus cotizaciones actualizadas.
 
-- **Relación:** Asociación (a través de PortafolioAcciones)
-- **Descripción:** Un portafolio contiene múltiples acciones.
-- **Detalles:** El portafolio de un inversor incluye todas las acciones compradas por el inversor, cada una con su cantidad y valor correspondiente.
+3. ### **Sistema – Operaciones**
+    - **Relación:** Asociación
+    - **Descripción:** El sistema registra todas las transacciones realizadas.
+    - **Detalles:** El sistema mantiene una lista de todas las transacciones realizadas por los inversores.
 
-1. **Portafolio - PortafolioAcciones:**
-
-- Relación: Composición
-- Descripción: Cada portafolio tiene un portafolioAcciones que agrupa registros de ese portafolio.
-
-1. **Operaciones - Cotizacion**
-
-- **Relación:** Asociación
-- **Descripción:** Cada operación involucra una acción específica.
-- **Detalles:** Una operación registra la compra o venta de una cierta cantidad de una acción específica.
-
-1. **Sistema - Inversor**
-
-- Relación: Asociación
-- Descripción: El sistema gestiona múltiples inversores.
-- Detalles: El sistema mantiene una lista de todos los inversores registrados.
-
-1. **Sistema - Cotizacion**
-
-- **Relación:** Asociación
-- **Descripción:** El sistema gestiona múltiples acciones disponibles en el mercado.
-- **Detalles:** El sistema mantiene una lista de todas las acciones disponibles y sus cotizaciones actualizadas.
-
-1. **Sistema – Operaciones**
-
-- **Relación:** Asociación
-- **Descripción:** El sistema registra todas las transacciones realizadas.
-- **Detalles:** El sistema mantiene una lista de todas las transacciones realizadas por los inversores.
-
-**ArgBroker Demo – UML Diagrama de Clases**
+## **ArgBroker Demo – UML Diagrama de Clases**
 
 ![](RackMultipart20240605-1-ihdtpe_html_a1630620da78d41a.jpg)
 
