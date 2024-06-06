@@ -22,68 +22,31 @@ Basándose en los requerimientos funcionales del proyecto, se solicita realizar 
 
 Entidades principales del sistema
 
-- Inversor
-- Acciones
-- Operaciones
 - Cotizaciones
+- Operaciones
+- Inversor
 - Portafolio
+- Acciones
 
 Atributos para cada Entidad
 
-**Inversor**
+| **Cotizaciones** | **Operaciones** | **Inversor**     | **Portafolio** | **Acciones** |
+|------------------|-----------------|------------------|----------------|--------------|
+| IdCotizacion     | IdOperacion     | IdInversor       | IdPortafolio   | IdAccion     |
+| IdAccion         | IdCotizacion    | DNI              | SaldoCuentaPesos | Ticker       |
+| Fecha            | IdTipoOperacion | CUIT             | TotalInvertidoActual | Nombre       |
+| Hora             | IdInversor      | Nombre           | RendimientoTotal |
+| UltimoOperado    | Fecha           | Apellido         |                |
+| PrecioApertura   | Hora            | Email            |                |
+| MinimoDiario     | PrecioOperado   | Domicilio        |                |
+| MaximoDiario     | CantidadOperada |                  |                |
+| PrecioCierre     | MontoTotal      |                  |                |
+| PrecioCompraActual | ComisionBroker  |                  |                |
+| PrecioVentaActual |                 |                  |                |
+| UltimoPrecioCierre |                 |                  |                |
+| CantidadDisponible |                 |                  |                |
 
-- IdInversor
-- DNI
-- CUIT
-- Nombre
-- Apellido
-- Email
-- Domicilio
 
-**Acciones**
-
-- IdAccion
-- Ticker
-- Nombre
-- Empresa
-- Sector
-
-**Operaciones**
-
-- IdOperacion
-- IdCotizacion
-- IdTipoOperacion
-- IdInversor
-- Fecha
-- Hora
-- PrecioOperado
-- CantidadOperada
-- MontoTotal
-- ComisionBroker
-
-**Cotizaciones**
-
-- IdCotizacion
-- IdAccion
-- Fecha
-- Hora
-- UltimoOperado
-- PrecioApertura
-- MinimoDiario
-- MaximoDiario
-- PrecioCierre
-- PrecioCompraActual
-- PrecioVentaActual
-- UltimoPrecioCierre
-- CantidadDisponible
-
-**Portafolio**
-
-- IdPortafolio
-- IdInversor
-- SaldoCuentaPesos
-- TotalInvertidoActual
-- RendimientoTotal
 
 ### **Explicación de las tablas de la Base de Datos**
 
